@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Coordinate measuring machine inspecting a part">
+  <rect width="800" height="600" fill="#0c2f47"/>
+  <g stroke="#1d4763" stroke-width="1"><path d="M0 100 H800 M0 200 H800 M0 300 H800 M0 400 H800 M0 500 H800 M100 0 V600 M300 0 V600 M500 0 V600 M700 0 V600"/></g>
+  <!-- CMM frame -->
+  <g stroke="#eef3f6" stroke-width="5" fill="none">
+    <rect x="150" y="120" width="500" height="360"/>
+    <path d="M400 120 V400"/>
+  </g>
+  <!-- granite base -->
+  <rect x="200" y="400" width="400" height="80" fill="#4a6478"/>
+  <!-- probe -->
+  <g fill="#f48101"><rect x="388" y="380" width="24" height="40"/><circle cx="400" cy="425" r="10"/></g>
+  <!-- part on table -->
+  <g fill="#eef3f6" stroke="#f48101" stroke-width="2"><rect x="340" y="430" width="120" height="40"/></g>
+  <!-- measurement callouts -->
+  <g stroke="#f48101" stroke-width="2" fill="none"><path d="M340 500 H460 M340 494 V506 M460 494 V506"/></g>
+  <text x="365" y="540" font-family="monospace" font-size="22" fill="#f48101">120.00 mm</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a CNC machining floor">
+  <rect width="800" height="600" fill="#e3e7ea"/>
+  <g stroke="#c2cdd5" stroke-width="1">
+    <path d="M0 480 H800 M0 520 H800 M0 560 H800"/>
+    <path d="M120 440 L60 600 M300 440 L280 600 M500 440 L540 600 M680 440 L740 600"/>
+  </g>
+  <!-- CNC machine bodies -->
+  <g fill="#0c2f47">
+    <rect x="120" y="250" width="180" height="200"/>
+    <rect x="500" y="230" width="200" height="220"/>
+  </g>
+  <g fill="#133a55">
+    <rect x="140" y="270" width="140" height="120"/>
+    <rect x="520" y="250" width="160" height="130"/>
+  </g>
+  <!-- machine windows -->
+  <g fill="#4a6478" opacity="0.8">
+    <rect x="155" y="285" width="110" height="90"/>
+    <rect x="535" y="265" width="130" height="100"/>
+  </g>
+  <!-- spindle / tool accents -->
+  <g fill="#f48101">
+    <rect x="200" y="230" width="20" height="40"/>
+    <rect x="590" y="205" width="22" height="45"/>
+    <rect x="150" y="430" width="120" height="8"/>
+    <rect x="520" y="430" width="160" height="8"/>
+  </g>
+  <!-- gantry beam -->
+  <g stroke="#0c2f47" stroke-width="6" fill="none">
+    <path d="M60 180 H760"/>
+    <path d="M120 180 V250 M700 180 V230"/>
+  </g>
+  <!-- pallets / parts -->
+  <g fill="#c2cdd5" stroke="#0c2f47" stroke-width="2">
+    <rect x="340" y="470" width="90" height="60"/>
+    <rect x="350" y="480" width="70" height="40" fill="#4a6478"/>
+  </g>
+</svg>

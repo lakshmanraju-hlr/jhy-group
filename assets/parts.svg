@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Precision machined metal components">
+  <rect width="800" height="600" fill="#e3e7ea"/>
+  <g stroke="#c2cdd5" stroke-width="1"><path d="M0 150 H800 M0 300 H800 M0 450 H800 M200 0 V600 M400 0 V600 M600 0 V600"/></g>
+  <!-- gear -->
+  <g transform="translate(260 230)" fill="#0c2f47">
+    <circle r="120"/><circle r="42" fill="#e3e7ea"/>
+    <g fill="#0c2f47"><rect x="-14" y="-140" width="28" height="40"/><rect x="-14" y="100" width="28" height="40"/><rect x="-140" y="-14" width="40" height="28"/><rect x="100" y="-14" width="40" height="28"/></g>
+    <g transform="rotate(45)" fill="#0c2f47"><rect x="-14" y="-140" width="28" height="40"/><rect x="-14" y="100" width="28" height="40"/><rect x="-140" y="-14" width="40" height="28"/><rect x="100" y="-14" width="40" height="28"/></g>
+    <circle r="42" fill="none" stroke="#f48101" stroke-width="6"/>
+  </g>
+  <!-- machined shaft -->
+  <g transform="translate(430 360)" fill="#4a6478" stroke="#0c2f47" stroke-width="3">
+    <rect x="0" y="0" width="300" height="60" rx="4"/>
+    <rect x="40" y="-12" width="40" height="84" fill="#0c2f47"/>
+    <rect x="170" y="-12" width="40" height="84" fill="#0c2f47"/>
+    <rect x="250" y="10" width="50" height="40" fill="#f48101"/>
+  </g>
+  <!-- bracket -->
+  <g transform="translate(520 120)" fill="none" stroke="#0c2f47" stroke-width="10">
+    <path d="M0 0 H140 V100"/><circle cx="0" cy="0" r="14" fill="#0c2f47"/><circle cx="140" cy="100" r="14" fill="#0c2f47"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" preserveAspectRatio="xMidYMid meet" role="img" aria-label="World map showing JHY Group facilities">
+  <rect width="800" height="420" fill="#0c2f47"/>
+  <g stroke="#1d4763" stroke-width="1"><path d="M0 70 H800 M0 140 H800 M0 210 H800 M0 280 H800 M0 350 H800 M100 0 V420 M200 0 V420 M300 0 V420 M400 0 V420 M500 0 V420 M600 0 V420 M700 0 V420"/></g>
+  <!-- abstract continents -->
+  <g fill="#133a55">
+    <path d="M120 120 q60 -30 140 -10 q40 60 -10 100 q-90 30 -150 -20 z"/>
+    <path d="M340 130 q70 -20 120 10 q30 70 -30 110 q-80 10 -110 -50 z"/>
+    <path d="M520 110 q90 -10 150 30 q20 80 -60 110 q-100 0 -120 -70 z"/>
+  </g>
+  <!-- connection arcs -->
+  <g stroke="#4a6478" stroke-width="1.5" fill="none" stroke-dasharray="4 5">
+    <path d="M600 170 Q450 60 250 180"/>
+    <path d="M600 170 Q500 320 410 200"/>
+  </g>
+  <!-- facility pins -->
+  <g fill="#f48101">
+    <circle cx="600" cy="170" r="9"/><circle cx="410" cy="200" r="9"/><circle cx="250" cy="180" r="9"/>
+  </g>
+  <g fill="#0c2f47"><circle cx="600" cy="170" r="3"/><circle cx="410" cy="200" r="3"/><circle cx="250" cy="180" r="3"/></g>
+  <g font-family="monospace" font-size="15" fill="#eef3f6">
+    <text x="615" y="160">TAIWAN</text>
+    <text x="425" y="225">INDIA</text>
+    <text x="150" y="170">UNITED STATES</text>
+  </g>
+</svg>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Request a Quote | JHY Group</title>
+  <meta name="description" content="Request a manufacturing quote from JHY Group. Send your drawing and a JHY engineer will respond within one business day." />
+  <meta name="robots" content="index, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============================ HEADER ============================ -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand" aria-label="JHY Group home">
+        <img src="assets/logo.png" srcset="assets/logo.png 1x, assets/logo@2x.png 2x" alt="JHY Group — Jin Hwo Yeng" class="brand-logo" />
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="capabilities.html">Capabilities</a>
+        <a href="industries.html">Industries</a>
+        <a href="quality.html">Quality</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="header-cta">
+        <a href="contact.html" class="btn btn--primary">Request a Quote <span class="arrow">→</span></a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a><span>/</span>Contact</p>
+        <span class="label">Request a Quote</span>
+        <h1 style="margin-top:1.25rem;">Send us your drawing. We'll send you a quote.</h1>
+        <p class="lead">Tell us about your part and your programme. A JHY Group engineer &mdash; not a sales script &mdash; will review it and respond within one business day.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid--12" style="align-items:start; gap:clamp(2rem,5vw,4rem);">
+          <div class="col-span-7 reveal">
+            <span class="label">Project Enquiry</span>
+            <h2 style="margin:1.25rem 0 2rem;">Start a conversation.</h2>
+            <form id="contact-form" class="form-grid" novalidate>
+              <div class="field--row">
+                <div class="field"><label for="name">Full name <span class="req">*</span></label><input id="name" name="name" type="text" autocomplete="name" required /></div>
+                <div class="field"><label for="company">Company <span class="req">*</span></label><input id="company" name="company" type="text" autocomplete="organization" required /></div>
+              </div>
+              <div class="field--row">
+                <div class="field"><label for="email">Email <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" required /></div>
+                <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" /></div>
+              </div>
+              <div class="field">
+                <label for="service">Service required</label>
+                <select id="service" name="service">
+                  <option value="">Select a capability&hellip;</option>
+                  <option>CNC Machining</option>
+                  <option>Sheet-Metal Fabrication</option>
+                  <option>Surface Finishing</option>
+                  <option>Assembly</option>
+                  <option>Multiple / Not sure</option>
+                </select>
+              </div>
+              <div class="field"><label for="message">Project details <span class="req">*</span></label><textarea id="message" name="message" required placeholder="Quantity, material, tolerances, target lead time&hellip;"></textarea></div>
+              <p class="form-note">For files, email drawings (STEP, PDF, DXF) to <a href="mailto:sales@jhygroup.net" style="color:var(--color-accent);">sales@jhygroup.net</a> referencing your name.</p>
+              <div class="form-status" role="status" aria-live="polite"></div>
+              <div><button type="submit" class="btn btn--primary">Submit Enquiry <span class="arrow">&rarr;</span></button></div>
+            </form>
+          </div>
+          <div class="col-span-5 reveal" style="grid-column: 8 / 13;">
+            <div class="contact-card">
+              <h3 style="margin-bottom:1.5rem;">Direct lines</h3>
+              <div class="contact-block"><span class="label">Sales</span><p><a href="mailto:sales@jhygroup.net">sales@jhygroup.net</a></p><p><a href="tel:+886412345678">+886 4 1234 5678</a></p></div>
+              <div class="contact-block"><span class="label">Headquarters</span><p>No. 88, Industrial Road<br/>Xitun District, Taichung 407<br/>Taiwan</p></div>
+              <div class="contact-block"><span class="label">India · Pune</span><p>Plot 14, MIDC Bhosari<br/>Pune 411026, India</p></div>
+              <div class="contact-block"><span class="label">USA · Detroit</span><p>2200 Industrial Pkwy<br/>Warren, MI 48089, USA</p></div>
+              <div class="contact-block"><span class="label">Hours</span><p>Mon&ndash;Fri · 08:30&ndash;18:00 local</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-intro">
+          <a href="index.html" class="brand" aria-label="JHY Group home">
+            <img src="assets/logo.png" srcset="assets/logo.png 1x, assets/logo@2x.png 2x" alt="JHY Group — Jin Hwo Yeng" class="brand-logo" />
+          </a>
+          <p>Precision CNC machining and sheet-metal manufacturing across Taiwan, India, and the United States.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="quality.html">Quality</a></li>
+            <li><a href="industries.html">Industries</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Capabilities</h4>
+          <ul>
+            <li><a href="capabilities.html">CNC Machining</a></li>
+            <li><a href="capabilities.html">Sheet Metal</a></li>
+            <li><a href="capabilities.html">Surface Finishing</a></li>
+            <li><a href="capabilities.html">Assembly</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:sales@jhygroup.net">sales@jhygroup.net</a></li>
+            <li><a href="tel:+886412345678">+886 4 1234 5678</a></li>
+            <li>No. 88, Industrial Rd.<br/>Taichung, Taiwan</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> JHY Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
