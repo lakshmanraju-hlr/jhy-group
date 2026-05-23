@@ -1,84 +1,56 @@
-# JHY Group — Website
+# JHY Group — Website Redesign
 
-A static, production-ready website for JHY Group. No build step, no
-dependencies to install — open `index.html` in any browser, or serve the
-folder. Fonts load from Google Fonts (needs internet); everything else
-(CSS, JS, images) is local and works offline.
+A static, multi-page redesign of jhygroup.net, rebuilt to match the real site's
+structure, content, and branding. No build step or dependencies — open
+`index.html` in a browser, or serve the folder. Fonts load from Google Fonts and
+the photography loads from your live domain (both need internet); the CSS, JS,
+and logos are local.
 
-## Run it locally
-Easiest — just double-click `index.html`.
-
-Or serve it (recommended, so paths behave exactly like production):
+## Run locally
+Double-click `index.html`, or serve it:
 ```
 cd jhy-group
-python3 -m http.server 8000
-# then open http://localhost:8000
+python3 -m http.server 8000   # then open http://localhost:8000
 ```
 
-## Folder structure
-```
-jhy-group/
-├── index.html          Home
-├── about.html          About
-├── capabilities.html   Capabilities
-├── industries.html     Industries
-├── quality.html        Quality & certifications
-├── contact.html        Contact + quote form
-├── css/
-│   └── styles.css       Entire design system (all styling lives here)
-├── js/
-│   └── main.js          Nav, scroll reveal, contact-form handling
-└── assets/
-    ├── logo.svg.txt     The logo markup + how to swap in your own file
-    ├── floor.svg        Illustration: machining floor
-    ├── parts.svg        Illustration: machined components
-    ├── metrology.svg    Illustration: CMM inspection
-    └── map.svg          Illustration: global facilities
-```
+## Pages (all 8, matching the live site)
+- index.html — Home
+- about.html — About (heritage, stats, vision/mission/values, leadership)
+- strengths.html — Strengths (Mould Fabrication; Sheet Metal)
+- certifications.html — Quality & Certifications (ISO 9001, IATF 16949, MACE; IMS & ISO 45001 in progress)
+- gallery.html — Part Gallery (filterable categories, ~18 parts)
+- locations.html — Locations (India, Taiwan, USA)
+- events.html — Event Gallery
+- contact.html — Contact Us (form)
 
-## Brand assets — your real logo & colors are applied
-Your uploaded logo and its colors are now live across all six pages.
+## Navigation
+Top bar (certifications · plants · email) + main nav: Home, About,
+Strengths (dropdown: All / Mould / Sheet Metal), Certifications,
+Part Gallery (dropdown: All / Stampings / Over-Moulded / Cable Assembly /
+Forgings & Castings / Various), Locations, Event Gallery, Contact Us (button).
+Header and footer are byte-identical on every page.
 
-**Logo:** `assets/logo.png` (+ `assets/logo@2x.png` for retina). The black
-background from the original file was removed so it sits cleanly on both the
-light header and the dark footer. It's used in the header and footer of every
-page. To replace it later, swap those two files (keep the names) or update the
-`<img class="brand-logo">` tags.
+## Branding
+- Logo: assets/logo.png (+ logo@2x.png retina, logo-white.png for the footer).
+- Colors (css/styles.css :root): orange accent #f48101, deep navy #0c2f47, from your logo.
+- Font: Inter (matches the original), at comfortable sizing.
 
-**Colors** — extracted from the logo and mapped in `css/styles.css` `:root`:
-```css
---color-primary:   #0c2f47;  /* deep navy (derived from logo blue) — dark sections, headings */
---color-secondary: #4a6478;  /* slate blue-grey — secondary text, rules */
---color-accent:    #f48101;  /* logo orange — CTAs, highlights */
---color-bg:        #f5f6f7;  /* cool off-white — page background */
---color-text:      #16222c;  /* near-black ink — body copy */
---color-brand-blue:#0d88c9;  /* the logo's bright blue (support tone) */
-```
-Note: the logo's bright blue (`#0d88c9`) is too saturated for large dark
-backgrounds, so dark sections use a deep navy derived from it. The pure brand
-blue is kept available as `--color-brand-blue`. To adjust anything, edit these
-values — the whole site updates.
+## Images — IMPORTANT
+The hero, strengths, event photos and client logos are referenced from your
+live domain (https://jhygroup.net/assets/...). They display anywhere with
+internet but are NOT bundled in this folder. To make the site fully
+self-contained (e.g. for offline use), download those files into /assets and
+update the URLs in the page HTML to relative paths (e.g. assets/filename.jpg).
+The page content is generated from page_content.py (IMG constant at the top).
 
 ## Contact form — make it live
-The form works in **demo mode** until you connect a backend. In
-`js/main.js`, set `FORM_ENDPOINT` to your service:
-```js
-var FORM_ENDPOINT = "https://formspree.io/f/your_form_id";
-```
-Works with Formspree, Web3Forms, or your own API/serverless route. Until
-then it validates input and shows a friendly demo message (nothing is sent).
+Form works in demo mode until you connect a backend. In js/main.js set
+`FORM_ENDPOINT` to your service (Formspree, Web3Forms, or your own route).
 
-## Editing copy
-All text is in the `.html` files as plain HTML — edit directly. Headings,
-paragraphs, stats, and contact details are all production copy you can
-adjust to match real figures and addresses.
-
-## Consistency guarantees (verified at build)
-- Identical header & footer on all 6 pages
-- Exactly one `<h1>` per page
-- All brand colors mapped to CSS variables (no hard-coded brand colors)
-- One canonical button style used site-wide
-- Consistent card styling across pages
-- No placeholder/lorem text
-- No gradients on buttons, no glows, no decorative blobs
-```
+## Verified before shipping
+- Same header & footer on every page (hash-matched)
+- One H1 per page; correct heading hierarchy
+- Top bar on every page
+- Brand palette in CSS variables; one canonical button style
+- Consistent card styles; real production content (no placeholder text)
+- Footer on every page
