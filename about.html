@@ -3,15 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About JHY Group — Precision Manufacturing Since 1998</title>
-  <meta name="description" content="JHY Group is an integrated precision manufacturer with facilities in Taiwan, India, and the United States, built on precision, reliability, and partnership." />
+  <title>About JHY Group — Precision at Global Scale</title>
+  <meta name="description" content="Founded in 2005 and grown across Taiwan, India, and the United States, JHY Group is a premier manufacturing partner for the world's most demanding industries." />
   <meta name="robots" content="index, follow" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+
+  <!-- ============================ TOP BAR ============================ -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <span class="topbar-item"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg> ISO 9001 &amp; IATF 16949 Certified</span>
+        <span class="topbar-item"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg> Global Plants: India &amp; Taiwan</span>
+      </div>
+      <a class="topbar-mail" href="mailto:info@jhytechserve.com"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> info@jhytechserve.com</a>
+    </div>
+  </div>
 
   <!-- ============================ HEADER ============================ -->
   <header class="site-header">
@@ -22,13 +33,31 @@
       <nav class="nav" aria-label="Primary">
         <a href="index.html">Home</a>
         <a href="about.html" aria-current="page">About</a>
-        <a href="capabilities.html">Capabilities</a>
-        <a href="industries.html">Industries</a>
-        <a href="quality.html">Quality</a>
-        <a href="contact.html">Contact</a>
+        <div class="nav-dd">
+          <button class="nav-dd-btn" aria-expanded="false">Strengths <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="nav-dd-menu">
+            <a href="strengths.html">All Strengths</a>
+            <a href="strengths.html#mould">Mould Fabrication</a>
+            <a href="strengths.html#sheet-metal">Sheet Metal</a>
+          </div>
+        </div>
+        <a href="certifications.html">Certifications</a>
+        <div class="nav-dd">
+          <button class="nav-dd-btn" aria-expanded="false">Part Gallery <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="nav-dd-menu">
+            <a href="gallery.html">All Parts</a>
+            <a href="gallery.html#stampings">Stampings</a>
+            <a href="gallery.html#over-moulded">Over-Moulded</a>
+            <a href="gallery.html#cable">Cable Assembly</a>
+            <a href="gallery.html#forgings">Forgings &amp; Castings</a>
+            <a href="gallery.html#various">Various</a>
+          </div>
+        </div>
+        <a href="locations.html">Locations</a>
+        <a href="events.html">Event Gallery</a>
       </nav>
       <div class="header-cta">
-        <a href="contact.html" class="btn btn--primary">Request a Quote <span class="arrow">→</span></a>
+        <a href="contact.html" class="btn btn--primary">Contact Us <span class="arrow">→</span></a>
       </div>
       <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
@@ -38,9 +67,9 @@
     <section class="page-hero">
       <div class="container">
         <p class="breadcrumb"><a href="index.html">Home</a><span>/</span>About</p>
-        <span class="label">Established 1998</span>
-        <h1 style="margin-top:1.25rem;">A quarter-century of precision, across three continents.</h1>
-        <p class="lead">JHY Group began as a single machine shop in Taichung. Today it is an integrated manufacturing group serving original equipment manufacturers worldwide.</p>
+        <span class="label">Born in Taiwan, expanded to India, trusted globally</span>
+        <h1 style="margin-top:1.25rem;">Precision at Global Scale</h1>
+        <p class="lead">JHY Group is a premier manufacturing partner for the world's most demanding industries.</p>
       </div>
     </section>
 
@@ -48,53 +77,45 @@
       <div class="container">
         <div class="split">
           <div class="reveal">
-            <span class="label">Our Story</span>
-            <h2 style="margin:1.25rem 0;">Built by machinists, run by engineers.</h2>
-            <p style="color:var(--color-secondary); margin-bottom:1.25rem;">What started in 1998 as a four-machine job shop has grown into a coordinated network of facilities in Taiwan, India, and the United States. Through every stage of that growth, one principle held: the part that leaves our floor must be exactly the part on the drawing.</p>
-            <p style="color:var(--color-secondary);">We invest in people and metrology in equal measure. Our process engineers sit beside the production floor, and our inspection lab answers to quality, not to schedule. That structure is deliberate &mdash; it is how a part is made right the first time.</p>
+            <span class="label">Our Heritage</span>
+            <h2 style="margin:1.25rem 0;">A heritage built on partnership.</h2>
+            <p style="color:var(--color-secondary); margin-bottom:1.25rem;">Founded in 2005, the JHY Group was built on a commitment to connect closely with our customers and truly understand their evolving needs. That same year, we expanded our footprint with the opening of a U.S. office, enhancing our ability to serve and support our clients.</p>
+            <p style="color:var(--color-secondary);">Soon after, we established operations in India, laying the foundation for what would become our manufacturing arm, JTPL Techserve.</p>
           </div>
           <div class="split-media reveal">
-            <div class="media-frame"><img src="assets/parts.svg" alt="Precision machined components produced by JHY Group" /><span class="frame-tag">First-article parts</span></div>
+            <div class="media-frame"><img src="https://jhygroup.net/assets/collaborative-walkthrough-in-metal-processing-plan-2026-03-16-_1776378912984-Juqs0CTT.jpg" alt="Collaborative walkthrough in the metal processing plant" /></div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--muted">
-      <div class="container">
-        <div class="section-head reveal"><span class="label">Global Footprint</span><h2>Three facilities. One quality system.</h2><p class="lead">Regional capacity gives our clients supply resilience without compromising consistency.</p></div>
-        <div class="split">
-          <div class="split-media reveal"><div class="media-frame" style="aspect-ratio:16/10;"><img src="assets/map.svg" alt="Map of JHY Group facilities in Taiwan, India and the United States" /><span class="frame-tag">TW · IN · US</span></div></div>
-          <div class="reveal">
-            <table class="spec-table">
-              <tr><td>Taichung, Taiwan</td><td>Group headquarters &middot; CNC machining, 5-axis, R&amp;D and central metrology lab.</td></tr>
-              <tr><td>Pune, India</td><td>High-volume machining and sheet-metal fabrication for automotive and industrial programmes.</td></tr>
-              <tr><td>Detroit, USA</td><td>North American assembly, finishing, and customer engineering support.</td></tr>
-            </table>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-head reveal"><span class="label">What We Stand For</span><h2>Principles that don't bend.</h2></div>
-        <div class="grid grid--3">
-          <article class="card reveal"><div class="card-index">01</div><h3>Precision</h3><p>Every dimension is verified, every process is controlled. Tolerance is a promise, not an aspiration.</p></article>
-          <article class="card reveal"><div class="card-index">02</div><h3>Reliability</h3><p>On-time, in-spec, every time. Our reputation rides on the consistency of the part you didn't have to inspect.</p></article>
-          <article class="card reveal"><div class="card-index">03</div><h3>Partnership</h3><p>We engage early, advise honestly, and treat your programme's success as the measure of our own.</p></article>
         </div>
       </div>
     </section>
 
     <section class="section section--dark">
       <div class="container">
-        <div class="section-head reveal" style="margin-bottom:3rem;"><span class="label">Milestones</span><h2>The road to here.</h2></div>
-        <div class="grid grid--4">
-          <div class="stat reveal"><div class="stat-num">1998</div><div class="stat-label">Founded in Taichung</div></div>
-          <div class="stat reveal"><div class="stat-num">2009</div><div class="stat-label">India plant opens</div></div>
-          <div class="stat reveal"><div class="stat-num">2016</div><div class="stat-label">US operations established</div></div>
-          <div class="stat reveal"><div class="stat-num">2021</div><div class="stat-label">IATF &amp; AS9100 certified</div></div>
+        <div class="grid grid--3">
+          <div class="stat reveal"><div class="stat-num">30<span>+</span></div><div class="stat-label">Years of excellence</div></div>
+          <div class="stat reveal"><div class="stat-num">2</div><div class="stat-label">Global plants</div></div>
+          <div class="stat reveal"><div class="stat-num">20<span>+</span></div><div class="stat-label">Countries served</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted">
+      <div class="container">
+        <div class="grid grid--3">
+          <article class="card reveal"><span class="label">Our Vision</span><p style="margin-top:1rem; color:var(--color-text); font-size:1.15rem; max-width:none;">Best in Class Engineering organization that maximizes stakeholder value.</p></article>
+          <article class="card reveal"><span class="label">Our Mission</span><p style="margin-top:1rem; color:var(--color-secondary); max-width:none;">Building an employee-driven and socially responsible Global Engineering Organization using innovative methods in producing Automotive and Non-Automotive parts with cost-effective and efficient management, to become a preferred Global Partner.</p></article>
+          <article class="card reveal"><span class="label">Our Values</span><p style="margin-top:1rem; color:var(--color-secondary); max-width:none;">Honesty, Integrity, Commitment, Excellent Service Standards, Client Confidentiality.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal"><span class="label">Leadership</span><h2>Leadership Team</h2><p class="lead">The people driving JHY Group's global vision.</p></div>
+        <div class="grid grid--3">
+          <article class="card card--leader reveal"><div class="leader-avatar">LR</div><h3>Lakshman Raju</h3><p class="leader-role">President, JHY Techserve Private Limited</p></article>
+          <article class="card card--leader reveal"><div class="leader-avatar">CH</div><h3>Cooper Hsu</h3><p class="leader-role">General Manager, JHY Group</p></article>
+          <article class="card card--leader reveal"><div class="leader-avatar">KB</div><h3>Kent Barnes</h3><p class="leader-role">Vice President, JHY Group</p></article>
         </div>
       </div>
     </section>
@@ -103,8 +124,8 @@
   <!-- ============================ CTA BAND ============================ -->
   <section class="cta-band">
     <div class="container">
-      <h2>Have a drawing ready? Let's quote it.</h2>
-      <a href="contact.html" class="btn btn--dark">Request a Quote <span class="arrow">&rarr;</span></a>
+      <h2>Ready to discuss your project?</h2>
+      <a href="contact.html" class="btn btn--dark">Contact Us <span class="arrow">&rarr;</span></a>
     </div>
   </section>
 
@@ -113,44 +134,42 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-intro">
-          <a href="index.html" class="brand" aria-label="JHY Group home">
-            <img src="assets/logo.png" srcset="assets/logo.png 1x, assets/logo@2x.png 2x" alt="JHY Group — Jin Hwo Yeng" class="brand-logo" />
-          </a>
-          <p>Precision CNC machining and sheet-metal manufacturing across Taiwan, India, and the United States.</p>
+          <img src="assets/logo-white.png" alt="JHY Group" class="footer-logo" />
+          <p>Precision metal stampings, casting, forging, and sheet-metal assemblies. A trusted global manufacturing partner for automotive, aerospace, and industrial OEMs.</p>
+          <div class="footer-badges">
+            <span class="cert-badge">ISO 9001</span>
+            <span class="cert-badge">IATF 16949</span>
+          </div>
         </div>
         <div class="footer-col">
           <h4>Company</h4>
           <ul>
-            <li><a href="about.html">About</a></li>
-            <li><a href="quality.html">Quality</a></li>
-            <li><a href="industries.html">Industries</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="certifications.html">Quality &amp; Certifications</a></li>
+            <li><a href="gallery.html">Part Gallery</a></li>
+            <li><a href="locations.html">Locations</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Capabilities</h4>
+          <h4>Locations</h4>
           <ul>
-            <li><a href="capabilities.html">CNC Machining</a></li>
-            <li><a href="capabilities.html">Sheet Metal</a></li>
-            <li><a href="capabilities.html">Surface Finishing</a></li>
-            <li><a href="capabilities.html">Assembly</a></li>
+            <li><a href="locations.html#india"><strong>India</strong> · Malur, Karnataka</a></li>
+            <li><a href="locations.html#taiwan"><strong>Taiwan</strong> · Taichung City</a></li>
+            <li><a href="locations.html#usa"><strong>USA</strong> · Salt Lake City, UT</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Contact</h4>
+          <h4>Legal</h4>
           <ul>
-            <li><a href="mailto:sales@jhygroup.net">sales@jhygroup.net</a></li>
-            <li><a href="tel:+886412345678">+886 4 1234 5678</a></li>
-            <li>No. 88, Industrial Rd.<br/>Taichung, Taiwan</li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Accessibility Statement</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <p>© <span id="year">2026</span> JHY Group. All rights reserved.</p>
-        <div class="footer-legal">
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Use</a>
-        </div>
+        <p>Precision Engineering at Global Scale.</p>
       </div>
     </div>
   </footer>

@@ -3,15 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact & Request a Quote | JHY Group</title>
-  <meta name="description" content="Request a manufacturing quote from JHY Group. Send your drawing and a JHY engineer will respond within one business day." />
+  <title>Contact Us | JHY Group</title>
+  <meta name="description" content="Partner with a global manufacturing leader. Send JHY Group your project details for a comprehensive engineering review and competitive quotation." />
   <meta name="robots" content="index, follow" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+
+  <!-- ============================ TOP BAR ============================ -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <span class="topbar-item"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg> ISO 9001 &amp; IATF 16949 Certified</span>
+        <span class="topbar-item"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg> Global Plants: India &amp; Taiwan</span>
+      </div>
+      <a class="topbar-mail" href="mailto:info@jhytechserve.com"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> info@jhytechserve.com</a>
+    </div>
+  </div>
 
   <!-- ============================ HEADER ============================ -->
   <header class="site-header">
@@ -22,25 +33,43 @@
       <nav class="nav" aria-label="Primary">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
-        <a href="capabilities.html">Capabilities</a>
-        <a href="industries.html">Industries</a>
-        <a href="quality.html">Quality</a>
-        <a href="contact.html" aria-current="page">Contact</a>
+        <div class="nav-dd">
+          <button class="nav-dd-btn" aria-expanded="false">Strengths <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="nav-dd-menu">
+            <a href="strengths.html">All Strengths</a>
+            <a href="strengths.html#mould">Mould Fabrication</a>
+            <a href="strengths.html#sheet-metal">Sheet Metal</a>
+          </div>
+        </div>
+        <a href="certifications.html">Certifications</a>
+        <div class="nav-dd">
+          <button class="nav-dd-btn" aria-expanded="false">Part Gallery <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="nav-dd-menu">
+            <a href="gallery.html">All Parts</a>
+            <a href="gallery.html#stampings">Stampings</a>
+            <a href="gallery.html#over-moulded">Over-Moulded</a>
+            <a href="gallery.html#cable">Cable Assembly</a>
+            <a href="gallery.html#forgings">Forgings &amp; Castings</a>
+            <a href="gallery.html#various">Various</a>
+          </div>
+        </div>
+        <a href="locations.html">Locations</a>
+        <a href="events.html">Event Gallery</a>
       </nav>
       <div class="header-cta">
-        <a href="contact.html" class="btn btn--primary">Request a Quote <span class="arrow">→</span></a>
+        <a href="contact.html" class="btn btn--primary">Contact Us <span class="arrow">→</span></a>
       </div>
       <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </header>
 
   <main>
-    <section class="page-hero">
+    <section class="page-hero page-hero--contact">
       <div class="container">
-        <p class="breadcrumb"><a href="index.html">Home</a><span>/</span>Contact</p>
-        <span class="label">Request a Quote</span>
-        <h1 style="margin-top:1.25rem;">Send us your drawing. We'll send you a quote.</h1>
-        <p class="lead">Tell us about your part and your programme. A JHY Group engineer &mdash; not a sales script &mdash; will review it and respond within one business day.</p>
+        <p class="breadcrumb"><a href="index.html">Home</a><span>/</span>Contact Us</p>
+        <span class="label label--plain" style="color:#fff;">Contact Us</span>
+        <h1 style="margin-top:1rem;">Contact Us</h1>
+        <p class="lead" style="color:rgba(255,255,255,0.92);">Partner with a global manufacturing leader. Provide your project details and our engineering team will provide a comprehensive review and competitive quotation.</p>
       </div>
     </section>
 
@@ -48,42 +77,28 @@
       <div class="container">
         <div class="grid grid--12" style="align-items:start; gap:clamp(2rem,5vw,4rem);">
           <div class="col-span-7 reveal">
-            <span class="label">Project Enquiry</span>
-            <h2 style="margin:1.25rem 0 2rem;">Start a conversation.</h2>
+            <h2 style="margin-bottom:2rem;">Send us your project details.</h2>
             <form id="contact-form" class="form-grid" novalidate>
               <div class="field--row">
-                <div class="field"><label for="name">Full name <span class="req">*</span></label><input id="name" name="name" type="text" autocomplete="name" required /></div>
+                <div class="field"><label for="name">Name <span class="req">*</span></label><input id="name" name="name" type="text" autocomplete="name" required /></div>
                 <div class="field"><label for="company">Company <span class="req">*</span></label><input id="company" name="company" type="text" autocomplete="organization" required /></div>
               </div>
               <div class="field--row">
-                <div class="field"><label for="email">Email <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" required /></div>
-                <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" /></div>
+                <div class="field"><label for="email">Work Email <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" required /></div>
+                <div class="field"><label for="phone">Phone Number <span class="req">*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" required /></div>
               </div>
-              <div class="field">
-                <label for="service">Service required</label>
-                <select id="service" name="service">
-                  <option value="">Select a capability&hellip;</option>
-                  <option>CNC Machining</option>
-                  <option>Sheet-Metal Fabrication</option>
-                  <option>Surface Finishing</option>
-                  <option>Assembly</option>
-                  <option>Multiple / Not sure</option>
-                </select>
-              </div>
-              <div class="field"><label for="message">Project details <span class="req">*</span></label><textarea id="message" name="message" required placeholder="Quantity, material, tolerances, target lead time&hellip;"></textarea></div>
-              <p class="form-note">For files, email drawings (STEP, PDF, DXF) to <a href="mailto:sales@jhygroup.net" style="color:var(--color-accent);">sales@jhygroup.net</a> referencing your name.</p>
+              <div class="field"><label for="message">Message <span class="req">*</span></label><textarea id="message" name="message" required placeholder="Tell us about your part: quantity, material, tolerances, target lead time&hellip;"></textarea></div>
+              <p class="form-note">Drawings (STEP, PDF, DXF) can be emailed to <a href="mailto:info@jhytechserve.com" style="color:var(--color-accent);">info@jhytechserve.com</a> referencing your name.</p>
               <div class="form-status" role="status" aria-live="polite"></div>
-              <div><button type="submit" class="btn btn--primary">Submit Enquiry <span class="arrow">&rarr;</span></button></div>
+              <div><button type="submit" class="btn btn--primary">Send Message <span class="arrow">&rarr;</span></button></div>
             </form>
           </div>
           <div class="col-span-5 reveal" style="grid-column: 8 / 13;">
             <div class="contact-card">
-              <h3 style="margin-bottom:1.5rem;">Direct lines</h3>
-              <div class="contact-block"><span class="label">Sales</span><p><a href="mailto:sales@jhygroup.net">sales@jhygroup.net</a></p><p><a href="tel:+886412345678">+886 4 1234 5678</a></p></div>
-              <div class="contact-block"><span class="label">Headquarters</span><p>No. 88, Industrial Road<br/>Xitun District, Taichung 407<br/>Taiwan</p></div>
-              <div class="contact-block"><span class="label">India · Pune</span><p>Plot 14, MIDC Bhosari<br/>Pune 411026, India</p></div>
-              <div class="contact-block"><span class="label">USA · Detroit</span><p>2200 Industrial Pkwy<br/>Warren, MI 48089, USA</p></div>
-              <div class="contact-block"><span class="label">Hours</span><p>Mon&ndash;Fri · 08:30&ndash;18:00 local</p></div>
+              <h3 style="margin-bottom:1.5rem;">Global Offices</h3>
+              <div class="contact-block"><span class="label">India &middot; Manufacturing</span><p>Malur Taluk, Kolar District, Karnataka, India</p><p><a href="mailto:info@jhytechserve.com">info@jhytechserve.com</a></p><p><a href="tel:+912012345678">+91 20 1234 5678</a></p></div>
+              <div class="contact-block"><span class="label">Taiwan &middot; HQ</span><p>Taichung City, Taiwan 401</p><p><a href="mailto:sales@jhy.com.tw">sales@jhy.com.tw</a></p><p><a href="tel:+886423591234">+886 4 2359 1234</a></p></div>
+              <div class="contact-block"><span class="label">USA &middot; Liaison</span><p>Salt Lake City, Utah, USA</p></div>
             </div>
           </div>
         </div>
@@ -96,44 +111,42 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-intro">
-          <a href="index.html" class="brand" aria-label="JHY Group home">
-            <img src="assets/logo.png" srcset="assets/logo.png 1x, assets/logo@2x.png 2x" alt="JHY Group — Jin Hwo Yeng" class="brand-logo" />
-          </a>
-          <p>Precision CNC machining and sheet-metal manufacturing across Taiwan, India, and the United States.</p>
+          <img src="assets/logo-white.png" alt="JHY Group" class="footer-logo" />
+          <p>Precision metal stampings, casting, forging, and sheet-metal assemblies. A trusted global manufacturing partner for automotive, aerospace, and industrial OEMs.</p>
+          <div class="footer-badges">
+            <span class="cert-badge">ISO 9001</span>
+            <span class="cert-badge">IATF 16949</span>
+          </div>
         </div>
         <div class="footer-col">
           <h4>Company</h4>
           <ul>
-            <li><a href="about.html">About</a></li>
-            <li><a href="quality.html">Quality</a></li>
-            <li><a href="industries.html">Industries</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="certifications.html">Quality &amp; Certifications</a></li>
+            <li><a href="gallery.html">Part Gallery</a></li>
+            <li><a href="locations.html">Locations</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Capabilities</h4>
+          <h4>Locations</h4>
           <ul>
-            <li><a href="capabilities.html">CNC Machining</a></li>
-            <li><a href="capabilities.html">Sheet Metal</a></li>
-            <li><a href="capabilities.html">Surface Finishing</a></li>
-            <li><a href="capabilities.html">Assembly</a></li>
+            <li><a href="locations.html#india"><strong>India</strong> · Malur, Karnataka</a></li>
+            <li><a href="locations.html#taiwan"><strong>Taiwan</strong> · Taichung City</a></li>
+            <li><a href="locations.html#usa"><strong>USA</strong> · Salt Lake City, UT</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Contact</h4>
+          <h4>Legal</h4>
           <ul>
-            <li><a href="mailto:sales@jhygroup.net">sales@jhygroup.net</a></li>
-            <li><a href="tel:+886412345678">+886 4 1234 5678</a></li>
-            <li>No. 88, Industrial Rd.<br/>Taichung, Taiwan</li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Accessibility Statement</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <p>© <span id="year">2026</span> JHY Group. All rights reserved.</p>
-        <div class="footer-legal">
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Use</a>
-        </div>
+        <p>Precision Engineering at Global Scale.</p>
       </div>
     </div>
   </footer>
